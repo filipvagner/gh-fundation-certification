@@ -6,5 +6,9 @@ This is MD code block
 ```
 
 ```sh
-This is SH code block
+mkdir gh-fundation-certification
+```
+
+```
+This is just code block
 ```
